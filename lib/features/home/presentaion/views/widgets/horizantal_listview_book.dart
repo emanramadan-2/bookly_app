@@ -6,11 +6,17 @@ class HorizantalListviewBook extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ListView(
-      scrollDirection: Axis.horizontal,
-      children: [
-       ListViewItem(),
-      ],
+    return ListView.builder(
+       scrollDirection: Axis.horizontal,
+      itemBuilder: (context, index) {  // ////
+        return  const Padding(
+          padding: EdgeInsets.symmetric(horizontal: 8.0),
+          child: ListViewItem(),
+        );
+      }
+
+     
+   
 
     );
   }
