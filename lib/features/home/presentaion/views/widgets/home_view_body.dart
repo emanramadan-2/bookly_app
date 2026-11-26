@@ -16,8 +16,8 @@ class HomeViewBody extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             CustomAppBar(),
-         SizedBox(
-            height: MediaQuery.of(context).size.height* .3,
+         SizedBox( // to control size of list item 
+            height: MediaQuery.of(context).size.height* .25,
           child: HorizantalListviewBook()),
         SizedBox(height: 50,),
           Text('Best Seller', style: Styles.bodyMedium,)
