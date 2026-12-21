@@ -21,7 +21,7 @@ class HomeViewBody extends StatelessWidget {
             height: MediaQuery.of(context).size.height* .25,
           child: HorizantalListviewBook()),
         SizedBox(height: 50,),
-          Text('Best Seller', style: Styles.bodyMedium,),
+          Text('Best Seller', style: Styles.textStyle18,),
              SizedBox(height: 50,),
           BestSellerListviewItem(),
 
