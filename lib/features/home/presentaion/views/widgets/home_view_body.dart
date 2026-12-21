@@ -1,4 +1,5 @@
 import 'package:bookly_app/core/utils/styles.dart';
+import 'package:bookly_app/features/home/presentaion/views/widgets/best_seller_listview_item.dart';
 import 'package:bookly_app/features/home/presentaion/views/widgets/custom_app_bar.dart';
 import 'package:bookly_app/features/home/presentaion/views/widgets/horizantal_listview_book.dart';
 import 'package:flutter/material.dart';
@@ -20,7 +21,10 @@ class HomeViewBody extends StatelessWidget {
             height: MediaQuery.of(context).size.height* .25,
           child: HorizantalListviewBook()),
         SizedBox(height: 50,),
-          Text('Best Seller', style: Styles.bodyMedium,)
+          Text('Best Seller', style: Styles.bodyMedium,),
+             SizedBox(height: 50,),
+          BestSellerListviewItem(),
+
           ],
         ),
       )
