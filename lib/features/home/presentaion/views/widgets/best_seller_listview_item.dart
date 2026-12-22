@@ -1,14 +1,18 @@
 import 'package:bookly_app/constants.dart';
+import 'package:bookly_app/core/utils/app_router.dart';
 import 'package:bookly_app/core/utils/styles.dart';
 import 'package:bookly_app/features/home/presentaion/views/widgets/book_rating.dart';
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 class BestSellerListviewItem extends StatelessWidget {
   const BestSellerListviewItem({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return  SizedBox(
+    return GestureDetector(
+      onTap: () => context.push(AppRouter.kBookDetailsView),
+      child: SizedBox(
       height: 125,
       child: Row(
         children: [
@@ -58,6 +62,8 @@ width: MediaQuery.of(context).size.width*.5,
           ],
         ),
       
+    );
+      ),
     );
   }
 }

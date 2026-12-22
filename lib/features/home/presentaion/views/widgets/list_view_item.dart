@@ -1,11 +1,15 @@
+import 'package:bookly_app/core/utils/app_router.dart';
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 class ListViewItem extends StatelessWidget {
   const ListViewItem({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return AspectRatio(
+    return GestureDetector(
+      onTap: () => context.push(AppRouter.kBookDetailsView),
+      child: AspectRatio(
       aspectRatio: 2.7 / 4,
       child: Container(
         decoration: BoxDecoration(
@@ -16,6 +20,7 @@ class ListViewItem extends StatelessWidget {
             image: AssetImage('assets/images/test_image.png'),
           ),
         ),
+      ),
       ),
     );
   }
