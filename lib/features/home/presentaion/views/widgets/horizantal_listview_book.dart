@@ -1,4 +1,4 @@
-import 'package:bookly_app/features/home/presentaion/views/widgets/list_view_item.dart';
+import 'package:bookly_app/features/home/presentaion/views/widgets/custom_book_image.dart';
 import 'package:flutter/material.dart';
 
 class HorizantalListviewBook extends StatelessWidget {
@@ -11,7 +11,7 @@ class HorizantalListviewBook extends StatelessWidget {
       itemBuilder: (context, index) {  // ////
         return  const Padding(
           padding: EdgeInsets.symmetric(horizontal: 8.0),
-          child: ListViewItem(),
+          child: CustomBookImage(),
         );
       }
 
