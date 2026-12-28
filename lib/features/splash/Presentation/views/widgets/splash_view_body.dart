@@ -1,4 +1,4 @@
-import 'package:bookly_app/constants.dart';
+
 import 'package:bookly_app/core/utils/assets.dart';
 import 'package:bookly_app/features/splash/Presentation/views/widgets/sliding_text.dart';
 import 'package:flutter/material.dart';

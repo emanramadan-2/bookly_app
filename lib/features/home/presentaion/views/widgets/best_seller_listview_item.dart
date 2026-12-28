@@ -60,10 +60,9 @@ width: MediaQuery.of(context).size.width*.5,
   )
        
           ],
-        ),
+        ))
+    
+    );
       
-    );
-      ),
-    );
   }
 }

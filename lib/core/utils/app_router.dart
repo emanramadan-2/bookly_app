@@ -10,7 +10,7 @@ abstract class AppRouter {
   static final router = GoRouter(
     initialLocation: '/',
     routes: [
-      GoRoute(
+      GoRoute(// goRoute for each view in the app
         path: '/',
         builder: (context, state) => const SplashView(),
       ),

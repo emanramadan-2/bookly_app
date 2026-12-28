@@ -24,7 +24,7 @@ class BooklyApp extends StatelessWidget {
         ),
       ),
 
-      home: SplashView(),
+      // home: SplashView(),
     );
   }
 }
