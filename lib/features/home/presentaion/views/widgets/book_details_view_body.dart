@@ -1,6 +1,8 @@
 import 'package:bookly_app/core/utils/styles.dart';
+import 'package:bookly_app/core/widgets/custom_button.dart';
 import 'package:bookly_app/features/home/presentaion/views/widgets/book_details_custom_app_bar.dart';
 import 'package:bookly_app/features/home/presentaion/views/widgets/book_rating.dart';
+import 'package:bookly_app/features/home/presentaion/views/widgets/books_action.dart';
 import 'package:bookly_app/features/home/presentaion/views/widgets/custom_book_image.dart';
 import 'package:flutter/material.dart';
 
@@ -53,6 +55,10 @@ class BookDetailsViewBody extends StatelessWidget {
       BookRating(
         mainAxisAlignment: MainAxisAlignment.center,
       ),
+       SizedBox(height: 37),
+    BooksAction(
+
+    ),
       ],
     );
   }
