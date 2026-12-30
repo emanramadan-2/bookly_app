@@ -1,4 +1,5 @@
 import 'package:bookly_app/constants.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter/painting.dart';
 
 abstract class Styles {
@@ -6,7 +7,7 @@ abstract class Styles {
 static const textStyle18=TextStyle(
 fontSize: 18,
 fontWeight: FontWeight.w600,
-
+color: Colors.white,
 );
 static const textStyles20=TextStyle(
   fontSize: 20,
@@ -18,7 +19,6 @@ static const textStyles20=TextStyle(
 static const textStyles14=TextStyle(
   fontSize: 14,
   fontWeight: FontWeight.normal,
-
 
 );
 static const textStyles16=TextStyle(
